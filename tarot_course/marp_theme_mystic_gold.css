@@ -1,0 +1,55 @@
+/* @theme mystic-gold */
+
+@import "default";
+
+section {
+  font-family: "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", "PingFang SC", sans-serif;
+  color: #211a12;
+  background-image: url("mystic_bg.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+h1, h2, h3 {
+  letter-spacing: 0.6px;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+h1 {
+  font-size: 46px;
+}
+
+.subtitle {
+  font-size: 20px;
+  color: #6a5639;
+}
+
+.cols {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 26px;
+  align-items: center;
+}
+
+.card {
+  border: 1px solid #c9b58d;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.86);
+  box-shadow: 0 10px 30px rgba(70, 52, 22, 0.15);
+}
+
+.box {
+  border-left: 4px solid #c59a4f;
+  padding-left: 16px;
+  background: rgba(255, 255, 255, 0.75);
+}
+
+ul {
+  font-size: 22px;
+  line-height: 1.7;
+  margin-top: 8px;
+}
+
+li::marker {
+  color: #c59a4f;
+}

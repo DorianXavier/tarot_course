@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "course": "Tarot",
+    "version": "1.0",
+    "language": "zh-CN",
+    "note": "Sample bank; expand as needed"
+  },
+  "questions": [
+    {
+      "id": "T-SC-001",
+      "type": "single",
+      "difficulty": "easy",
+      "topic": "基本概念",
+      "stem": "大阿卡纳的主要作用是：",
+      "options": [
+        "事件细节",
+        "核心主题",
+        "现实资源",
+        "具体时间"
+      ],
+      "answer": [1],
+      "analysis": "大阿卡纳更偏向主题与人生主轴。"
+    },
+    {
+      "id": "T-SC-002",
+      "type": "single",
+      "difficulty": "easy",
+      "topic": "四元素",
+      "stem": "四元素中与情感最相关的是：",
+      "options": [
+        "权杖",
+        "圣杯",
+        "宝剑",
+        "星币"
+      ],
+      "answer": [1],
+      "analysis": "圣杯对应情感与关系。"
+    },
+    {
+      "id": "T-SC-003",
+      "type": "single",
+      "difficulty": "medium",
+      "topic": "牌阵",
+      "stem": "凯尔特十字中常见的“阻力位”含义是：",
+      "options": [
+        "过去",
+        "潜意识阻碍",
+        "未来",
+        "结果"
+      ],
+      "answer": [1],
+      "analysis": "阻力位常指阻碍/挑战或潜意识阻力。"
+    },
+    {
+      "id": "T-SC-004",
+      "type": "single",
+      "difficulty": "easy",
+      "topic": "解读流程",
+      "stem": "解读流程中最优先的是：",
+      "options": [
+        "直接给结论",
+        "先确认问题与边界",
+        "先看逆位",
+        "先解释宫廷牌"
+      ],
+      "answer": [1],
+      "analysis": "问题澄清是解读的前提。"
+    },
+    {
+      "id": "T-MC-001",
+      "type": "multiple",
+      "difficulty": "medium",
+      "topic": "提问设计",
+      "stem": "适合作为提问的类型有：",
+      "options": [
+        "我会不会死？",
+        "我能如何提升恋爱质量？",
+        "这份工作三个月内的变化趋势？",
+        "如何应对目前的冲突？"
+      ],
+      "answer": [1, 2, 3],
+      "analysis": "合理问题应可行动且边界清晰。"
+    },
+    {
+      "id": "T-MC-002",
+      "type": "multiple",
+      "difficulty": "easy",
+      "topic": "小阿卡纳",
+      "stem": "小阿卡纳四组分别代表：",
+      "options": [
+        "行动/情感/思考/现实",
+        "时间/空间/命运/财运",
+        "过去/现在/未来/结果",
+        "人际/事业/健康/学业"
+      ],
+      "answer": [0],
+      "analysis": "权杖/圣杯/宝剑/星币对应行动/情感/思考/现实。"
+    },
+    {
+      "id": "T-TF-001",
+      "type": "true_false",
+      "difficulty": "easy",
+      "topic": "记录",
+      "stem": "抽牌后不需要记录牌位与方向。",
+      "answer": [0],
+      "analysis": "记录是复盘与一致性基础。"
+    },
+    {
+      "id": "T-TF-002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "topic": "解读原则",
+      "stem": "同一张牌在不同位置可以有不同指向。",
+      "answer": [1],
+      "analysis": "位置决定语境。"
+    },
+    {
+      "id": "T-SA-001",
+      "type": "short_answer",
+      "difficulty": "medium",
+      "topic": "问题澄清",
+      "stem": "简述“问题澄清”的步骤与目的。",
+      "answer": ["限定时间范围", "明确主体", "明确目标", "排除不可问范围"],
+      "analysis": "评分按要点给分。"
+    },
+    {
+      "id": "T-CA-001",
+      "type": "case",
+      "difficulty": "hard",
+      "topic": "凯尔特十字",
+      "stem": "给定问题与凯尔特十字牌阵，输出结构化报告。",
+      "rubric": [
+        "问题澄清 10",
+        "牌位解读 20",
+        "结构化结论 15",
+        "风险提示 5"
+      ]
+    }
+  ]
+}
